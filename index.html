@@ -1,0 +1,760 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Salão Café com Beleza | Todos os Santos - Rio de Janeiro, RJ</title>
+  <meta
+    name="description"
+    content="Beleza, cuidado e um delicioso café esperando por você em Todos os Santos, RJ. Tratamentos capilares, alisamento, coloração, penteados, unhas, spa dos pés, depilação, sobrancelhas, cílios, maquiagem e limpeza de pele na Rua Piauí, 440."
+  />
+
+  <!-- Google Fonts: Cormorant Garamond + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    // Configuração da paleta e tipografia do Salão Café com Beleza
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            espresso: '#261912',
+            roast: '#3D291E',
+            caramel: '#C29363',
+            caramelHover: '#A87B4E',
+            cream: '#FAF6F1',
+            latte: '#EFE7DD',
+          },
+          fontFamily: {
+            serif: ['"Cormorant Garamond"', 'Georgia', 'serif'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* Camada quente em tons de café expresso sobre a fotografia do topo */
+    .hero-bg {
+      background-color: #261912;
+      background-image:
+        linear-gradient(
+          95deg,
+          rgba(38, 25, 18, 0.94) 0%,
+          rgba(38, 25, 18, 0.85) 55%,
+          rgba(38, 25, 18, 0.72) 100%
+        ),
+        url('https://images.unsplash.com/photo-1560066984-138dadb4c035?auto=format&fit=crop&w=1600&q=80');
+      background-size: cover;
+      background-position: center;
+    }
+  </style>
+</head>
+<body class="bg-cream text-espresso font-sans antialiased selection:bg-caramel selection:text-espresso overflow-x-hidden">
+
+  <!-- HEADER FIXO -->
+  <header class="fixed top-0 inset-x-0 z-50 bg-espresso/95 backdrop-blur-md border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-3">
+      <!-- Logo & Marca -->
+      <a href="#topo" class="flex items-center gap-3 group shrink-0">
+        <img
+          src="https://imgup.uk/i/53qK0D0B.jpg"
+          onerror="this.src='https://placehold.co/96x96/261912/C29363?text=CB'"
+          alt="Logo Salão Café com Beleza"
+          class="w-11 h-11 sm:w-12 sm:h-12 rounded-full object-cover border-2 border-caramel shadow-md group-hover:scale-105 transition"
+        />
+        <div>
+          <span class="font-serif text-xl sm:text-2xl font-bold text-white tracking-wide block leading-none">
+            Café com Beleza
+          </span>
+          <span class="text-[10px] sm:text-[11px] uppercase tracking-[0.22em] text-caramel font-semibold block mt-1">
+            Salão &amp; Estética • RJ
+          </span>
+        </div>
+      </a>
+
+      <!-- Navegação Desktop -->
+      <nav aria-label="Navegação principal" class="hidden lg:flex items-center gap-7 text-sm font-medium text-white/80">
+        <a href="#servicos" class="hover:text-caramel transition">Serviços</a>
+        <a href="#experiencia" class="hover:text-caramel transition">A Experiência</a>
+        <a href="#localizacao" class="hover:text-caramel transition">Endereço &amp; Horários</a>
+      </nav>
+
+      <!-- Botões de Ação no Topo -->
+      <div class="flex items-center gap-2 shrink-0">
+        <a
+          href="https://www.instagram.com/salaocafecombeleza/"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Instagram do Salão Café com Beleza"
+          class="w-10 h-10 rounded-full bg-white/10 hover:bg-caramel text-white hover:text-espresso border border-white/15 flex items-center justify-center transition"
+        >
+          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+          </svg>
+        </a>
+
+        <a
+          href="https://www.trinks.com/cafe-com-beleza"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hidden sm:inline-flex items-center gap-1.5 bg-white/10 hover:bg-white/20 text-white border border-white/20 font-semibold text-xs sm:text-sm px-4 py-2.5 rounded-full transition"
+        >
+          <span>Trinks</span>
+          <span aria-hidden="true">&#8599;</span>
+        </a>
+
+        <a
+          href="https://wa.me/5521983463701?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20no%20Sal%C3%A3o%20Caf%C3%A9%20com%20Beleza."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="bg-caramel hover:bg-caramelHover text-espresso font-bold text-xs sm:text-sm px-4 sm:px-5 py-2.5 rounded-full transition shadow-lg inline-flex items-center gap-2"
+        >
+          <span>Agendar</span>
+          <span aria-hidden="true">&rarr;</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- HERO SECTION -->
+  <section id="topo" class="hero-bg pt-32 pb-20 md:pt-40 md:pb-28 text-white">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+        <div class="lg:col-span-8">
+          <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-white/10 border border-caramel/35 text-caramel text-xs font-semibold uppercase tracking-[0.18em] mb-6">
+            <span>Todos os Santos • Rio de Janeiro - RJ</span>
+          </div>
+
+          <h1 class="font-serif text-4xl sm:text-5xl md:text-6xl font-bold leading-[1.08] mb-6">
+            Beleza, cuidado e um <span class="text-caramel italic font-semibold">bom café</span> esperando por você.
+          </h1>
+
+          <p class="text-white/85 text-base sm:text-lg leading-relaxed max-w-2xl mb-8">
+            No <strong>Salão Café com Beleza</strong>, você aproveita um ambiente acolhedor e climatizado com café expresso e cappuccino cortesia, atendimento adulto e infantil e sala exclusiva para estética.
+          </p>
+
+          <!-- CTAs Principais: WhatsApp + Trinks -->
+          <div class="flex flex-col sm:flex-row flex-wrap gap-3.5 mb-10">
+            <a
+              href="https://wa.me/5521983463701?text=Ol%C3%A1!%20Vim%20pelo%20site%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio%20no%20Sal%C3%A3o%20Caf%C3%A9%20com%20Beleza."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="bg-caramel hover:bg-caramelHover text-espresso font-bold px-7 py-4 rounded-full transition shadow-xl inline-flex items-center justify-center gap-2.5 text-sm sm:text-base"
+            >
+              <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+              </svg>
+              <span>Agendar pelo WhatsApp</span>
+            </a>
+
+            <a
+              href="https://www.trinks.com/cafe-com-beleza"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="bg-white/10 hover:bg-white/20 text-white border border-caramel/50 font-semibold px-7 py-4 rounded-full transition inline-flex items-center justify-center gap-2 text-sm sm:text-base"
+            >
+              <span>Agendar Online (Trinks)</span>
+              <span aria-hidden="true">&#8599;</span>
+            </a>
+
+            <a
+              href="#servicos"
+              class="bg-transparent hover:bg-white/10 text-white/90 border border-white/20 font-semibold px-6 py-4 rounded-full transition inline-flex items-center justify-center gap-2 text-sm sm:text-base"
+            >
+              <span>Ver Serviços</span>
+            </a>
+          </div>
+
+          <!-- Destaques do Hero -->
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-6 border-t border-white/15">
+            <div class="bg-white/5 rounded-2xl p-4 border border-white/10">
+              <p class="font-serif text-lg font-bold text-caramel">Café &amp; Cappuccino Cortesia</p>
+              <p class="text-xs text-white/75 mt-1">Servidos durante o atendimento em um ambiente climatizado e acolhedor.</p>
+            </div>
+            <div class="bg-white/5 rounded-2xl p-4 border border-white/10">
+              <p class="font-serif text-lg font-bold text-caramel">Adulto e Infantil</p>
+              <p class="text-xs text-white/75 mt-1">Atendimento acolhedor para toda a família em Todos os Santos.</p>
+            </div>
+            <div class="bg-white/5 rounded-2xl p-4 border border-white/10">
+              <p class="font-serif text-lg font-bold text-caramel">Sala Exclusiva de Estética</p>
+              <p class="text-xs text-white/75 mt-1">Privacidade e conforto para seus cuidados faciais e corporais.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cartão de Identidade Visual -->
+        <div class="lg:col-span-4">
+          <div class="bg-roast/95 border border-caramel/35 rounded-3xl p-7 text-center shadow-2xl">
+            <img
+              src="https://imgup.uk/i/53qK0D0B.jpg"
+              onerror="this.src='https://placehold.co/240x240/261912/C29363?text=Cafe+com+Beleza'"
+              alt="Identidade visual do Salão Café com Beleza"
+              class="w-40 h-40 sm:w-44 sm:h-44 rounded-2xl object-cover mx-auto border-2 border-caramel shadow-lg mb-4"
+            />
+            <p class="font-serif text-2xl font-bold text-white">Salão Café com Beleza</p>
+            <a
+              href="https://www.instagram.com/salaocafecombeleza/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-xs font-semibold tracking-wider uppercase text-caramel hover:underline inline-block mt-1"
+            >
+              @salaocafecombeleza
+            </a>
+            <p class="text-xs text-white/75 mt-3 leading-relaxed">
+              Rua Piauí, 440 – Todos os Santos<br />Rio de Janeiro - RJ, CEP 20770-130
+            </p>
+            <div class="mt-5 flex flex-col gap-2.5">
+              <a
+                href="https://wa.me/5521983463701?text=Ol%C3%A1!%20Gostaria%20de%20reservar%20um%20hor%C3%A1rio%20no%20Sal%C3%A3o%20Caf%C3%A9%20com%20Beleza."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full bg-caramel hover:bg-caramelHover text-espresso font-bold text-xs uppercase tracking-wider py-3.5 px-5 rounded-full transition inline-flex items-center justify-center"
+              >
+                Reservar via WhatsApp
+              </a>
+              <a
+                href="https://www.trinks.com/cafe-com-beleza"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="w-full bg-white/10 hover:bg-white/20 text-white border border-white/20 font-semibold text-xs uppercase tracking-wider py-3 px-5 rounded-full transition inline-flex items-center justify-center gap-1.5"
+              >
+                <span>Agendar no Trinks</span>
+                <span aria-hidden="true">&#8599;</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GRADE DE SERVIÇOS COM FILTROS INTERATIVOS -->
+  <section id="servicos" class="py-20 sm:py-24 bg-cream">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <span class="text-caramelHover font-bold text-xs uppercase tracking-[0.22em]">Nossos Serviços</span>
+        <h2 class="font-serif text-3xl sm:text-5xl font-bold text-espresso mt-2 mb-4">
+          Cuidado completo para realçar você
+        </h2>
+        <p class="text-roast/80 text-sm sm:text-base">
+          Filtre por categoria ou escolha diretamente entre os 14 serviços para agendar pelo WhatsApp com mensagem personalizada ou online no Trinks.
+        </p>
+      </div>
+
+      <!-- Barra de Filtros por Categoria -->
+      <div
+        id="filtros-servicos"
+        role="tablist"
+        aria-label="Filtrar serviços por categoria"
+        class="flex flex-wrap items-center justify-center gap-2 sm:gap-2.5 mb-12"
+      >
+        <button
+          type="button"
+          data-filter="todos"
+          aria-selected="true"
+          class="filter-btn px-4 py-2.5 rounded-full text-xs sm:text-sm font-bold transition bg-espresso text-caramel border border-espresso shadow-sm cursor-pointer"
+        >
+          Todos (14)
+        </button>
+        <button
+          type="button"
+          data-filter="cabelos"
+          aria-selected="false"
+          class="filter-btn px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition bg-white hover:bg-latte text-espresso border border-espresso/15 cursor-pointer"
+        >
+          Cabelos &amp; Penteados
+        </button>
+        <button
+          type="button"
+          data-filter="unhas"
+          aria-selected="false"
+          class="filter-btn px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition bg-white hover:bg-latte text-espresso border border-espresso/15 cursor-pointer"
+        >
+          Unhas &amp; Pés
+        </button>
+        <button
+          type="button"
+          data-filter="olhar-make"
+          aria-selected="false"
+          class="filter-btn px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition bg-white hover:bg-latte text-espresso border border-espresso/15 cursor-pointer"
+        >
+          Sobrancelhas, Cílios &amp; Make
+        </button>
+        <button
+          type="button"
+          data-filter="estetica-pele"
+          aria-selected="false"
+          class="filter-btn px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition bg-white hover:bg-latte text-espresso border border-espresso/15 cursor-pointer"
+        >
+          Estética, Pele &amp; Depilação
+        </button>
+      </div>
+
+      <!-- Grid Dinâmico dos 14 Serviços -->
+      <div id="grid-servicos" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+    </div>
+  </section>
+
+  <!-- SEÇÃO A EXPERIÊNCIA -->
+  <section id="experiencia" class="py-20 sm:py-24 bg-latte border-y border-espresso/10">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        <!-- Foto de Café -->
+        <div class="lg:col-span-6 relative">
+          <div class="rounded-3xl overflow-hidden shadow-2xl border border-espresso/10 aspect-[4/3]">
+            <img
+              src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?auto=format&fit=crop&w=1100&q=80"
+              onerror="this.src='https://placehold.co/800x600/261912/C29363?text=Cafe+com+Beleza'"
+              alt="Café expresso e cappuccino servidos no Salão Café com Beleza"
+              class="w-full h-full object-cover"
+            />
+          </div>
+          <div class="mt-4 sm:mt-0 sm:absolute sm:-bottom-6 sm:right-6 bg-espresso text-white p-5 rounded-2xl shadow-xl border border-caramel/35 max-w-xs">
+            <p class="font-serif text-xl font-bold text-caramel">Cortesia da Casa</p>
+            <p class="text-xs text-white/80 mt-1 leading-relaxed">
+              Café expresso e cappuccino cortesia, além de Wi-Fi para você relaxar durante o atendimento.
+            </p>
+          </div>
+        </div>
+
+        <!-- Texto e Diferenciais -->
+        <div class="lg:col-span-6">
+          <span class="text-caramelHover font-bold text-xs uppercase tracking-[0.22em]">A Experiência</span>
+          <h2 class="font-serif text-3xl sm:text-5xl font-bold text-espresso mt-2 mb-5">
+            O encontro perfeito entre beleza e um bom café
+          </h2>
+          <p class="text-roast/85 text-sm sm:text-base leading-relaxed mb-6">
+            Criamos um ambiente acolhedor e climatizado em Todos os Santos para que você se sinta em casa do início ao fim — com café expresso e cappuccino cortesia, Wi-Fi, atendimento adulto e infantil e sala exclusiva de estética.
+          </p>
+
+          <div class="space-y-4 mb-8">
+            <div class="bg-cream rounded-2xl p-4 border border-espresso/10 flex items-start gap-3.5">
+              <span class="w-7 h-7 rounded-full bg-caramel/25 text-espresso font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">&#10003;</span>
+              <div>
+                <h3 class="font-semibold text-espresso text-sm">Café Expresso &amp; Cappuccino Cortesia + Wi-Fi</h3>
+                <p class="text-xs text-roast/80 mt-0.5">Bebidas cortesia servidas durante o atendimento e conexão Wi-Fi para seu conforto.</p>
+              </div>
+            </div>
+
+            <div class="bg-cream rounded-2xl p-4 border border-espresso/10 flex items-start gap-3.5">
+              <span class="w-7 h-7 rounded-full bg-caramel/25 text-espresso font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">&#10003;</span>
+              <div>
+                <h3 class="font-semibold text-espresso text-sm">Atendimento Adulto e Infantil &amp; Sala Exclusiva de Estética</h3>
+                <p class="text-xs text-roast/80 mt-0.5">Ambiente climatizado e acolhedor para toda a família, com sala reservada para estética e cuidados da pele.</p>
+              </div>
+            </div>
+
+            <div class="bg-cream rounded-2xl p-4 border border-espresso/10 flex items-start gap-3.5">
+              <span class="w-7 h-7 rounded-full bg-caramel/25 text-espresso font-bold text-xs flex items-center justify-center shrink-0 mt-0.5">&#10003;</span>
+              <div>
+                <h3 class="font-semibold text-espresso text-sm">Formas de Pagamento</h3>
+                <p class="text-xs text-roast/80 mt-0.5">Aceitamos <strong>PIX</strong>, <strong>cartão de crédito</strong>, <strong>cartão de débito</strong> e <strong>dinheiro</strong>.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center gap-3">
+            <a
+              href="https://wa.me/5521983463701?text=Ol%C3%A1!%20Quero%20agendar%20minha%20experi%C3%AAncia%20no%20Sal%C3%A3o%20Caf%C3%A9%20com%20Beleza."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="bg-espresso hover:bg-roast text-white font-semibold text-sm px-6 py-3.5 rounded-full transition shadow-md inline-flex items-center gap-2"
+            >
+              <span>Agendar no WhatsApp</span>
+              <span>&rarr;</span>
+            </a>
+
+            <a
+              href="https://www.trinks.com/cafe-com-beleza"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="bg-caramel hover:bg-caramelHover text-espresso font-bold text-sm px-5 py-3.5 rounded-full transition shadow-md inline-flex items-center gap-1.5"
+            >
+              <span>Agendar no Trinks</span>
+              <span aria-hidden="true">&#8599;</span>
+            </a>
+
+            <a
+              href="https://www.instagram.com/salaocafecombeleza/"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="bg-white hover:bg-cream text-espresso border border-espresso/15 font-semibold text-sm px-5 py-3.5 rounded-full transition"
+            >
+              @salaocafecombeleza
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ENDEREÇO, HORÁRIOS E CONTATO (SEM MAPA) -->
+  <section id="localizacao" class="py-20 sm:py-24 bg-cream">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-espresso rounded-3xl p-8 sm:p-12 shadow-2xl text-white border border-caramel/25">
+        <div class="max-w-2xl mb-10">
+          <span class="text-caramel font-bold text-xs uppercase tracking-[0.22em]">Endereço &amp; Horários</span>
+          <h2 class="font-serif text-3xl sm:text-5xl font-bold mt-2 mb-3">
+            Visite o Salão Café com Beleza
+          </h2>
+          <p class="text-white/80 text-sm sm:text-base">
+            Confira nosso endereço completo em Todos os Santos, os dias e horários de atendimento e os canais diretos para agendar.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 text-sm">
+          <!-- Endereço Completo -->
+          <div class="bg-roast/90 rounded-2xl p-6 border border-white/10">
+            <p class="text-caramel font-bold uppercase tracking-wider text-xs mb-2">Endereço</p>
+            <p class="text-white font-semibold text-base leading-snug mb-1">
+              Rua Piauí, 440 – Todos os Santos
+            </p>
+            <p class="text-white/80 leading-relaxed">
+              Rio de Janeiro - RJ, CEP 20770-130
+            </p>
+          </div>
+
+          <!-- Horário de Funcionamento -->
+          <div class="bg-roast/90 rounded-2xl p-6 border border-white/10">
+            <p class="text-caramel font-bold uppercase tracking-wider text-xs mb-2">Horário de Funcionamento</p>
+            <ul class="text-white/90 space-y-1.5 leading-relaxed">
+              <li><strong class="text-white">Segunda-feira:</strong> 10h às 20h</li>
+              <li><strong class="text-white">Terça a Sábado:</strong> 09h às 20h</li>
+              <li><strong class="text-white">Domingo:</strong> Fechado</li>
+            </ul>
+          </div>
+
+          <!-- Contato, WhatsApp, Trinks e Instagram -->
+          <div class="bg-roast/90 rounded-2xl p-6 border border-white/10">
+            <p class="text-caramel font-bold uppercase tracking-wider text-xs mb-2">Contato &amp; Agendamento</p>
+            <div class="space-y-2 text-white/90">
+              <p>
+                <strong class="text-white">WhatsApp:</strong>
+                <a
+                  href="https://wa.me/5521983463701?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20no%20Sal%C3%A3o%20Caf%C3%A9%20com%20Beleza."
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-caramel hover:underline font-semibold ml-1"
+                >
+                  +55 21 98346-3701
+                </a>
+              </p>
+              <p>
+                <strong class="text-white">Agenda Online:</strong>
+                <a
+                  href="https://www.trinks.com/cafe-com-beleza"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-caramel hover:underline font-medium ml-1"
+                >
+                  trinks.com/cafe-com-beleza
+                </a>
+              </p>
+              <p>
+                <strong class="text-white">Instagram:</strong>
+                <a
+                  href="https://www.instagram.com/salaocafecombeleza/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-caramel hover:underline font-medium ml-1"
+                >
+                  @salaocafecombeleza
+                </a>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-8 pt-6 border-t border-white/15 flex flex-wrap gap-3">
+          <a
+            href="https://wa.me/5521983463701?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20no%20Sal%C3%A3o%20Caf%C3%A9%20com%20Beleza."
+            target="_blank"
+            rel="noopener noreferrer"
+            class="bg-caramel hover:bg-caramelHover text-espresso font-bold text-sm px-6 py-3.5 rounded-full transition shadow-lg"
+          >
+            Agendar pelo WhatsApp
+          </a>
+          <a
+            href="https://www.trinks.com/cafe-com-beleza"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="bg-white/15 hover:bg-white/25 text-white border border-white/20 font-semibold text-sm px-6 py-3.5 rounded-full transition inline-flex items-center gap-1.5"
+          >
+            <span>Agendar no Trinks</span>
+            <span aria-hidden="true">&#8599;</span>
+          </a>
+          <a
+            href="https://www.instagram.com/salaocafecombeleza/"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="bg-white/10 hover:bg-white/20 text-white font-semibold text-sm px-6 py-3.5 rounded-full transition"
+          >
+            Instagram
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="bg-espresso text-white/75 py-8 border-t border-white/10 text-xs sm:text-sm">
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+      <div class="flex items-center gap-3">
+        <img
+          src="https://imgup.uk/i/53qK0D0B.jpg"
+          onerror="this.src='https://placehold.co/64x64/261912/C29363?text=CB'"
+          alt="Logo Salão Café com Beleza"
+          class="w-8 h-8 rounded-full object-cover border border-caramel/60"
+        />
+        <span>Salão Café com Beleza • Rua Piauí, 440 – Todos os Santos, Rio de Janeiro - RJ, CEP 20770-130</span>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-5">
+        <a
+          href="https://www.trinks.com/cafe-com-beleza"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hover:text-caramel transition"
+        >
+          Agenda Trinks
+        </a>
+        <a
+          href="https://wa.me/5521983463701?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20hor%C3%A1rio%20no%20Sal%C3%A3o%20Caf%C3%A9%20com%20Beleza."
+          target="_blank"
+          rel="noopener noreferrer"
+          class="hover:text-caramel transition"
+        >
+          +55 21 98346-3701
+        </a>
+        <a
+          href="https://www.instagram.com/salaocafecombeleza/"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-caramel hover:underline font-medium"
+        >
+          @salaocafecombeleza
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- BOTÃO FLUTUANTE DO WHATSAPP -->
+  <a
+    href="https://wa.me/5521983463701?text=Ol%C3%A1!%20Vim%20pelo%20site%20do%20Sal%C3%A3o%20Caf%C3%A9%20com%20Beleza%20e%20gostaria%20de%20agendar%20um%20hor%C3%A1rio."
+    target="_blank"
+    rel="noopener noreferrer"
+    aria-label="Agendar horário pelo WhatsApp +55 21 98346-3701"
+    class="fixed bottom-6 right-6 z-50 bg-[#25D366] hover:bg-[#20bd5a] text-white p-4 rounded-full shadow-2xl transition transform hover:scale-105 flex items-center justify-center"
+  >
+    <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+    </svg>
+  </a>
+
+  <script>
+    // Renderização e filtragem interativa dos 14 serviços do Salão Café com Beleza
+    (function () {
+      try {
+        const WHATSAPP_BASE = 'https://wa.me/5521983463701?text=';
+        const TRINKS_URL = 'https://www.trinks.com/cafe-com-beleza';
+
+        const servicos = [
+          {
+            id: 1,
+            nome: 'Tratamento Capilar',
+            categoria: 'cabelos',
+            tag: 'Cabelos',
+            descricao: 'Hidratação, nutrição ou reconstrução profunda para devolver maciez, brilho e vitalidade aos fios.',
+          },
+          {
+            id: 2,
+            nome: 'Alisamento Capilar',
+            categoria: 'cabelos',
+            tag: 'Cabelos',
+            descricao: 'Alinhamento dos fios com redução de volume e frizz, mantendo movimento natural e aspecto saudável.',
+          },
+          {
+            id: 3,
+            nome: 'Coloração - Serviço Geral',
+            categoria: 'cabelos',
+            tag: 'Cabelos',
+            descricao: 'Coloração completa, retoque de raiz e nuances personalizadas com cobertura uniforme e brilho.',
+          },
+          {
+            id: 4,
+            nome: 'Penteados',
+            categoria: 'cabelos',
+            tag: 'Cabelos',
+            descricao: 'Produções elegantes e duradouras para casamentos, formaturas, festas e eventos especiais.',
+          },
+          {
+            id: 5,
+            nome: 'Alongamento de Unha Simples',
+            categoria: 'unhas',
+            tag: 'Unhas',
+            descricao: 'Alongamento prático e delicado para valorizar o formato e o comprimento das unhas no dia a dia.',
+          },
+          {
+            id: 6,
+            nome: 'Unha de Gel',
+            categoria: 'unhas',
+            tag: 'Unhas',
+            descricao: 'Estrutura resistente em gel com acabamento natural, brilho prolongado e cuidado detalhado.',
+          },
+          {
+            id: 7,
+            nome: 'Spa dos Pés',
+            categoria: 'unhas',
+            tag: 'Pés',
+            descricao: 'Ritual relaxante de cuidado para os pés com higienização, renovação e sensação de leveza.',
+          },
+          {
+            id: 8,
+            nome: 'Depilação',
+            categoria: 'estetica-pele',
+            tag: 'Depilação',
+            descricao: 'Remoção de pelos com técnicas cuidadosas e foco no conforto e bem-estar da pele.',
+          },
+          {
+            id: 9,
+            nome: 'Design de Sobrancelhas',
+            categoria: 'olhar-make',
+            tag: 'Sobrancelhas',
+            descricao: 'Mapeamento e modelagem personalizada respeitando a simetria do rosto e o crescimento natural.',
+          },
+          {
+            id: 10,
+            nome: 'Brow Lamination',
+            categoria: 'olhar-make',
+            tag: 'Sobrancelhas',
+            descricao: 'Alinhamento e definição dos fios das sobrancelhas para efeito encorpado, simétrico e moderno.',
+          },
+          {
+            id: 11,
+            nome: 'Extensão de Cílios',
+            categoria: 'olhar-make',
+            tag: 'Cílios',
+            descricao: 'Realce do olhar com volume e curvatura adaptados ao seu estilo e formato dos olhos.',
+          },
+          {
+            id: 12,
+            nome: 'Lash Lifting',
+            categoria: 'olhar-make',
+            tag: 'Cílios',
+            descricao: 'Curvatura e elevação dos cílios naturais para um olhar mais aberto e expressivo sem extensões.',
+          },
+          {
+            id: 13,
+            nome: 'Maquiagem',
+            categoria: 'olhar-make',
+            tag: 'Maquiagem',
+            descricao: 'Maquiagem social com preparação de pele, acabamento sofisticado e alta durabilidade para eventos.',
+          },
+          {
+            id: 14,
+            nome: 'Limpeza de Pele',
+            categoria: 'estetica-pele',
+            tag: 'Estética',
+            descricao: 'Cuidado facial realizado em sala exclusiva para remover impurezas, equilibrar e renovar a pele.',
+          },
+        ];
+
+        const gridEl = document.getElementById('grid-servicos');
+        const filterButtons = document.querySelectorAll('.filter-btn');
+
+        function criarMensagemWhatsApp(nomeServico) {
+          const texto = `Olá! Vim pelo site e gostaria de agendar o serviço *${nomeServico}* no Salão Café com Beleza.`;
+          return WHATSAPP_BASE + encodeURIComponent(texto);
+        }
+
+        function renderizarServicos(categoriaAtiva) {
+          if (!gridEl) return;
+
+          const listaFiltrada =
+            categoriaAtiva === 'todos'
+              ? servicos
+              : servicos.filter((item) => item.categoria === categoriaAtiva);
+
+          gridEl.innerHTML = listaFiltrada
+            .map(
+              (item) => `
+                <article class="bg-white rounded-2xl p-6 sm:p-7 border border-espresso/10 shadow-sm hover:border-caramel hover:shadow-lg transition flex flex-col justify-between">
+                  <div>
+                    <div class="flex items-center justify-between gap-2 mb-4">
+                      <span class="text-xs font-bold text-caramelHover uppercase tracking-widest">
+                        ${String(item.id).padStart(2, '0')}
+                      </span>
+                      <span class="px-3 py-1 rounded-full bg-latte text-espresso text-[11px] font-semibold border border-caramel/30">
+                        ${item.tag}
+                      </span>
+                    </div>
+                    <h3 class="font-serif text-2xl font-bold text-espresso mb-2">${item.nome}</h3>
+                    <p class="text-sm text-roast/80 leading-relaxed mb-6">${item.descricao}</p>
+                  </div>
+
+                  <div class="flex flex-col sm:flex-row gap-2.5 pt-4 border-t border-espresso/10">
+                    <a
+                      href="${criarMensagemWhatsApp(item.nome)}"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="flex-1 py-3 px-4 rounded-xl bg-espresso hover:bg-roast text-white font-semibold text-xs sm:text-sm transition flex items-center justify-between gap-2"
+                    >
+                      <span>Agendar no WhatsApp</span>
+                      <span class="text-caramel">&rarr;</span>
+                    </a>
+                    <a
+                      href="${TRINKS_URL}"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="py-3 px-4 rounded-xl bg-latte hover:bg-caramel/25 text-espresso border border-espresso/15 font-semibold text-xs sm:text-sm transition inline-flex items-center justify-center gap-1.5"
+                    >
+                      <span>Trinks</span>
+                      <span aria-hidden="true">&#8599;</span>
+                    </a>
+                  </div>
+                </article>
+              `
+            )
+            .join('');
+        }
+
+        function atualizarEstadoBotoes(categoriaAtiva) {
+          filterButtons.forEach((btn) => {
+            const isSelected = btn.dataset.filter === categoriaAtiva;
+            btn.setAttribute('aria-selected', String(isSelected));
+            if (isSelected) {
+              btn.className =
+                'filter-btn px-4 py-2.5 rounded-full text-xs sm:text-sm font-bold transition bg-espresso text-caramel border border-espresso shadow-sm cursor-pointer';
+            } else {
+              btn.className =
+                'filter-btn px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold transition bg-white hover:bg-latte text-espresso border border-espresso/15 cursor-pointer';
+            }
+          });
+        }
+
+        filterButtons.forEach((btn) => {
+          btn.addEventListener('click', () => {
+            const categoria = btn.dataset.filter || 'todos';
+            atualizarEstadoBotoes(categoria);
+            renderizarServicos(categoria);
+          });
+        });
+
+        renderizarServicos('todos');
+      } catch (error) {
+        console.error('Erro ao renderizar serviços:', error);
+      }
+    })();
+  </script>
+
+</body>
+</html>
